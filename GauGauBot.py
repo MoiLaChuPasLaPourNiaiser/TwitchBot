@@ -5,7 +5,7 @@ class TwitchBot(commands.Bot):
 
     def __init__(self):
         super().__init__(
-            token="4p7on1scvnos6bfqtgqtd5nxnvyifl",
+            token="token",
             prefix="!",                        
             initial_channels=["twitch.tv/gaugaulive"]    
         )
